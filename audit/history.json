@@ -1,5 +1,12 @@
 [
   {
+    "at": 1797931332,
+    "checks": 4,
+    "inspected": 2105,
+    "errors": 0,
+    "warnings": 80
+  },
+  {
     "at": 1797880854,
     "checks": 4,
     "inspected": 2105,
